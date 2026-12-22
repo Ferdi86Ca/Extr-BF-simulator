@@ -338,4 +338,4 @@ def render_kpi_row(line_name, emoji, base, target):
     k1.metric(t['extra_ebt_label'], f"+{extra_ebt:,.0f} €", f"{((target['marg']/base['marg'])-1)*100:+.1f}%" if base['marg'] > 0 else None)
     k2.metric(t['delta_pb_label'], f"{delta_pb_months:.1f} mesi" if lingua == "Italiano" else f"{delta_pb_months:.1f} mo", f"{delta_pb_yrs:.2f} yrs")
     k3.metric(t['cost_delay_label'], f"{cost_delay_mo:,.0f} €/m", delta="- Ritardo ROI" if lingua == "Italiano" else "- ROI Delay", delta_color="inverse")
-    k4.metric("Extra Output / Anno", f"+{target['ton'] - base['ton']:
+    k4.metric("Extra Output / Anno", f"+{target['ton'] - base['ton']:,.0f} ton")
